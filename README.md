@@ -1,28 +1,48 @@
-# Hi, I'm John Lin 👋
+John Lin
 
-I am a student developer interested in game development, mobile applications, and applying AI to make work easier, faster, and more efficient.
+Computer Science student building mobile apps, web projects, and games.
 
-## About Me
+I’m interested in software that is practical, well-designed, and actually useful. Most of my learning comes from building projects, running into problems, fixing them, and gradually improving how I write and structure code.
 
-- 🎮 Interested in game development
-- 📱 Building mobile application projects
-- 🤖 Exploring AI tools for productivity and practical solutions
-- 💻 Learning and improving through class projects, personal apps, and coding challenges
+Currently working mostly with Flutter, Dart, web technologies, C#, databases, and AI-assisted development workflows.
 
-## Technical Skills
+Selected work
 
-- Programming Languages: HTML, CSS, C#, Dart
-- Tools and Frameworks: Flutter, GitHub, VS Code, SQLite, SQL
-- Interests: Game Development, Mobile Apps, AI for Productivity, UI Design
+TCGC Student Master
+Offline-first student productivity app built around everyday academic needs—schedules, notes, reminders, calculators, number-system conversion, and local data storage.
 
-## Sample Projects
+Flutter Dart SQLite
 
-### 1. TCGC Student Master App
-A mobile-based student productivity and management system with features such as class scheduling, notes, reminders, calculator, and number system conversion.
+Mind Companion
+Mobile and web system exploring how AI can support student reflection and emotional well-being through conversational tools, check-ins, journaling, and stress-relief activities.
 
-### 2. Website about CPU Instruction Cycle
-A smart queue and registration system designed to help manage student enrollment more efficiently.
+Mobile AI SQL SQLite
 
-## Goals
+BlazingHeart
+2D game project built while learning gameplay systems, player interaction, level behavior, and development inside Unity.
 
-I want to continue improving my programming skills and create useful applications that solve real problems.
+Unity C#
+
+Web Projects
+I also build and maintain web projects where I work with responsive interfaces, component-based development, interaction logic, Git workflows, production builds, and deployment.
+
+HTML CSS JavaScript React Next.js TypeScript
+
+Stack
+Languages       Dart · C# · JavaScript · TypeScript · HTML · CSS
+Mobile          Flutter
+Web             React · Next.js · Tailwind CSS
+Game            Unity
+Data            SQLite · SQL · Supabase
+Workflow        Git · GitHub · VS Code
+What I'm working on
+
+Right now, I’m focused on getting better at:
+
+building cleaner mobile and web interfaces
+structuring projects beyond just “making it work”
+databases and application architecture
+testing, debugging, and deployment
+using AI as part of the development process without depending on it to do the thinking for me
+
+I’m still early in the process, so this profile is less about claiming expertise and more about documenting what I’m building and how my work improves over time.
